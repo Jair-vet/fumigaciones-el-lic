@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer-inner">
         <div className="footer-brand">
-          <ShieldLogo size={40} />
+          <ShieldLogo size={76} />
           <div>
             <p className="footer-name">{BUSINESS.name}</p>
             <p className="footer-slogan">{BUSINESS.slogan}</p>

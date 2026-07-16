@@ -6,7 +6,7 @@ export default function Header() {
     <header className="header">
       <div className="container header-inner">
         <a href="#inicio" className="brand">
-          <ShieldLogo size={34} />
+          <ShieldLogo size={56} />
           <span className="brand-name">
             Fumigaciones <strong>El Lic.</strong>
           </span>

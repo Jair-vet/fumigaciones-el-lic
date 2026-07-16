@@ -12,6 +12,7 @@ export default function Hero() {
   return (
     <section className="hero" id="inicio">
       <div className="container hero-inner">
+        <div className="hero-content">
         <p className="hero-kicker">{BUSINESS.tagline}</p>
         <h1>
           Control de plagas <span className="accent">rápido, seguro y efectivo</span>
@@ -38,6 +39,10 @@ export default function Hero() {
             </li>
           ))}
         </ul>
+        </div>
+        <div className="hero-logo">
+          <img src="/logo.png" alt="Logo Fumigaciones El Lic." />
+        </div>
       </div>
     </section>
   )
