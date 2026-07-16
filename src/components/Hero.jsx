@@ -1,7 +1,12 @@
 import { BUSINESS } from '../data'
-import { WhatsAppIcon, PhoneIcon, CheckIcon } from './Icons'
+import { WhatsAppIcon, PhoneIcon, CockroachIcon, RatIcon, TermiteIcon, BuildingIcon } from './Icons'
 
-const BULLETS = ['Cucarachas y hormigas', 'Ratas y ratones', 'Termitas y chinches', 'Casas, oficinas y locales']
+const BULLETS = [
+  { label: 'Cucarachas y hormigas', Icon: CockroachIcon },
+  { label: 'Ratas y ratones', Icon: RatIcon },
+  { label: 'Termitas y chinches', Icon: TermiteIcon },
+  { label: 'Casas, oficinas y locales', Icon: BuildingIcon },
+]
 
 export default function Hero() {
   return (
@@ -26,10 +31,10 @@ export default function Hero() {
           </a>
         </div>
         <ul className="hero-bullets">
-          {BULLETS.map((item) => (
-            <li key={item}>
-              <CheckIcon />
-              {item}
+          {BULLETS.map(({ label, Icon }) => (
+            <li key={label}>
+              <Icon />
+              {label}
             </li>
           ))}
         </ul>

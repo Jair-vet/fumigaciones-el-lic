@@ -8,7 +8,7 @@ export const BUSINESS = {
     'https://wa.me/523338294711?text=' +
     encodeURIComponent('Hola, me gustaría información sobre el servicio de fumigación.'),
   serviceArea: 'Guadalajara y Zona Metropolitana',
-  schedule: 'Lunes a sábado · 8:00 a 19:00',
+  schedule: 'Lunes a sábado · 10:00 a 21:00',
 }
 
 export const GALLERY = [
